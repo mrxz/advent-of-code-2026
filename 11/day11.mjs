@@ -1,5 +1,5 @@
 const input = [
-    /* Insert AoC day 6 input here */
+    /* Insert AoC day 11 input here */
     "acc = acc + 48 if acc < 460",
     "acc = 1538 - acc",
     "acc = 2109 - acc if acc > 1055",
